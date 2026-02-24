@@ -1,0 +1,18 @@
+/* Selector por etiquetas */
+header {
+    color: blue;
+}
+
+article h2 {
+    color: red;
+}
+
+/* Selector por clase */
+.subtitle {
+    color: green;
+}
+
+/* Selector po ID */
+#footer {
+    color: purple;
+}
